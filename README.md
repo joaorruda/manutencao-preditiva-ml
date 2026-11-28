@@ -1,8 +1,6 @@
 # Manutenção Preditiva com Machine Learning (AI4I 2020)
 
-Projeto em grupo (Grupo 6) para prever falhas em máquinas industriais e classificar o tipo de falha.
-
-**Integrantes:** Bruno Alberto, João Vinícius, Renan de Castro e Vitor Felipe.
+Projeto em grupo para prever falhas em máquinas industriais e classificar o tipo de falha.
 
 ## Notebooks
 
